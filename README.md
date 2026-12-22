@@ -10,9 +10,12 @@
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-blue?style=flat-square"/></a>
 </p>
 
-Watches for NosTale client processes and injects a DLL, such as a packet logger, into each new one. For capturing
-packets, [NosCore.DeveloperTools](https://github.com/NosCoreIO/NosCore.DeveloperTools) is the maintained tool; this
-injector is kept for DLLs that only need loading.
+> [!IMPORTANT]
+> This repository is retired and archived. Use [NosCore.DeveloperTools](https://github.com/NosCoreIO/NosCore.DeveloperTools)
+> to inject into the NosTale client and log its packets. The injector depended on Bleak, a library that is no
+> longer maintained, so it gets no further updates.
+
+Watches for NosTale client processes and injects a DLL into each new one.
 
 ## Configuration
 
@@ -35,12 +38,7 @@ dotnet build
 dotnet build/net11.0/NosCore.Injector.dll
 ```
 
-## Contributing
-
-Questions, ideas and pull requests are welcome; most of the discussion happens on [Discord](https://discord.gg/Eu3ETSw).
-It targets Windows only, since it works on the NosTale client's process. Any editor that handles .NET 11 works.
-In Visual Studio, [Roslynator](https://github.com/dotnet/roslynator) and
-[ReSharper](https://www.jetbrains.com/resharper/) help keep to the code style.
+It targets Windows only, since it works on the NosTale client's process.
 
 ## Supporting NosCore
 
